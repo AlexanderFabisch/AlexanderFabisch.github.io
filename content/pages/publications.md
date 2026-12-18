@@ -25,6 +25,12 @@ DOI: 10.1109/Humanoids53995.2022.10000165<br/>
 Robot Skill Learning
 --------------------
 
+Origanti, V.K., Kirchner, F., Fabisch, A. (2027).<br/>
+**3C-DMP: Composite, Contextual, and Compliant Dynamical Movement Primitives for Learning Complex Compliant Tasks.**<br/>
+Robotics and Autonomous Systems.<br/>
+Accepted.<br/>
+[Preprint](https://dx.doi.org/10.2139/ssrn.7067364)
+
 Origanti, V.K., Fabisch, A., Kirchner, F. (2026).<br/>
 **CVLAMP: Compliant Vision Language Action Movement Primitives.**<br/>
 In Late-Breaking Result, IEEE/RSJ International Conference on Intelligent Robots and Systems.<br/>
